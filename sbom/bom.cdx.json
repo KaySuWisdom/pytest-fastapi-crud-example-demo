@@ -870,7 +870,7 @@
   ],
   "dependencies": [
     {
-      "ref": "DevProject@DP-1370",
+      "ref": "DevProject_2@DP-544",
       "dependsOn": [
         "SQLAlchemy==2.0.59",
         "SQLAlchemy-Utils==0.41.2",
@@ -1033,7 +1033,7 @@
     }
   ],
   "metadata": {
-    "timestamp": "2026-12-21T06:31:50.680884+00:00",
+    "timestamp": "2026-12-22T01:41:31.466781+00:00",
     "tools": {
       "components": [
         {
@@ -1136,12 +1136,12 @@
     },
     "component": {
       "type": "application",
-      "bom-ref": "DevProject@DP-1370",
-      "name": "DevProject",
-      "version": "DP-1370"
+      "bom-ref": "DevProject_2@DP-544",
+      "name": "DevProject_2",
+      "version": "DP-544"
     }
   },
-  "serialNumber": "urn:uuid:69fb8bc8-6328-448a-b257-0fa92e7d9a75",
+  "serialNumber": "urn:uuid:6054e52f-16e4-4817-9b0c-1baef25763d0",
   "version": 1,
   "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
   "bomFormat": "CycloneDX",
