@@ -1,1149 +1,2350 @@
 {
-  "components": [
-    {
-      "bom-ref": "SQLAlchemy==2.0.59",
-      "description": "Database Abstraction Library",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://docs.sqlalchemy.org"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Issue Tracker",
-          "type": "issue-tracker",
-          "url": "https://github.com/sqlalchemy/sqlalchemy/"
-        },
-        {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
-          "url": "https://www.sqlalchemy.org"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "name": "SQLAlchemy",
-      "purl": "pkg:pypi/sqlalchemy@2.0.59",
-      "type": "library",
-      "version": "2.0.59"
-    },
-    {
-      "bom-ref": "SQLAlchemy-Utils==0.41.2",
-      "description": "Various utility functions for SQLAlchemy.",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
-          "url": "https://github.com/kvesteri/sqlalchemy-utils"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "name": "License :: OSI Approved :: BSD License"
-          }
-        }
-      ],
-      "name": "SQLAlchemy-Utils",
-      "purl": "pkg:pypi/sqlalchemy-utils@0.41.2",
-      "type": "library",
-      "version": "0.41.2"
-    },
-    {
-      "bom-ref": "annotated-types==0.8.0",
-      "description": "Reusable constraint types to use with typing.Annotated",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Source",
-          "type": "other",
-          "url": "https://github.com/annotated-types/annotated-types"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://github.com/annotated-types/annotated-types/releases"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://github.com/annotated-types/annotated-types"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "name": "annotated-types",
-      "purl": "pkg:pypi/annotated-types@0.8.0",
-      "type": "library",
-      "version": "0.8.0"
-    },
-    {
-      "bom-ref": "anyio==4.16.0",
-      "description": "High-level concurrency and networking framework on top of asyncio or Trio",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://anyio.readthedocs.io/en/latest/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Issue tracker",
-          "type": "issue-tracker",
-          "url": "https://github.com/agronholm/anyio/issues"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Source code",
-          "type": "other",
-          "url": "https://github.com/agronholm/anyio"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://anyio.readthedocs.io/en/stable/versionhistory.html"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "name": "anyio",
-      "purl": "pkg:pypi/anyio@4.16.0",
-      "type": "library",
-      "version": "4.16.0"
-    },
-    {
-      "bom-ref": "certifi==2026.11.20",
-      "description": "Python package for providing Mozilla's CA Bundle.",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Source",
-          "type": "other",
-          "url": "https://github.com/certifi/python-certifi"
-        },
-        {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
-          "url": "https://github.com/certifi/python-certifi"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MPL-2.0"
-          }
-        },
-        {
-          "license": {
-            "name": "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
-          }
-        }
-      ],
-      "name": "certifi",
-      "purl": "pkg:pypi/certifi@2026.11.20",
-      "type": "library",
-      "version": "2026.11.20"
-    },
-    {
-      "bom-ref": "click==8.5.1",
-      "description": "Composable command line interface toolkit",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Chat",
-          "type": "chat",
-          "url": "https://discord.gg/pallets"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://click.palletsprojects.com/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Source",
-          "type": "other",
-          "url": "https://github.com/pallets/click/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Donate",
-          "type": "other",
-          "url": "https://palletsprojects.com/donate"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changes",
-          "type": "release-notes",
-          "url": "https://click.palletsprojects.com/page/changes/"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause"
-          }
-        }
-      ],
-      "name": "click",
-      "purl": "pkg:pypi/click@8.5.1",
-      "type": "library",
-      "version": "8.5.1"
-    },
-    {
-      "bom-ref": "fastapi==0.115.0",
-      "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://fastapi.tiangolo.com/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Issues",
-          "type": "issue-tracker",
-          "url": "https://github.com/fastapi/fastapi/issues"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://fastapi.tiangolo.com/release-notes/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Repository",
-          "type": "vcs",
-          "url": "https://github.com/fastapi/fastapi"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://github.com/fastapi/fastapi"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "name": "fastapi",
-      "purl": "pkg:pypi/fastapi@0.115.0",
-      "type": "library",
-      "version": "0.115.0"
-    },
-    {
-      "bom-ref": "greenlet==3.5.6",
-      "description": "Lightweight in-process concurrent programming",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://greenlet.readthedocs.io"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Issues",
-          "type": "issue-tracker",
-          "url": "https://github.com/python-greenlet/greenlet/issues"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://greenlet.readthedocs.io/en/latest/changes.html"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Repository",
-          "type": "vcs",
-          "url": "https://github.com/python-greenlet/greenlet"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://greenlet.readthedocs.io"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "MIT AND PSF-2.0"
-        }
-      ],
-      "name": "greenlet",
-      "purl": "pkg:pypi/greenlet@3.5.6",
-      "type": "library",
-      "version": "3.5.6"
-    },
-    {
-      "bom-ref": "h11==0.16.0",
-      "description": "A pure-Python, bring-your-own-I/O implementation of HTTP/1.1",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
-          "url": "https://github.com/python-hyper/h11"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "name": "h11",
-      "purl": "pkg:pypi/h11@0.16.0",
-      "type": "library",
-      "version": "0.16.0"
-    },
-    {
-      "bom-ref": "httpcore==1.0.9",
-      "description": "A minimal low-level HTTP client.",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://www.encode.io/httpcore"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Source",
-          "type": "other",
-          "url": "https://github.com/encode/httpcore"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://www.encode.io/httpcore/"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause"
-          }
-        }
-      ],
-      "name": "httpcore",
-      "purl": "pkg:pypi/httpcore@1.0.9",
-      "type": "library",
-      "version": "1.0.9"
-    },
-    {
-      "bom-ref": "httpx==0.27.2",
-      "description": "The next generation HTTP client.",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://www.python-httpx.org"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Source",
-          "type": "other",
-          "url": "https://github.com/encode/httpx"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://github.com/encode/httpx/blob/master/CHANGELOG.md"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://github.com/encode/httpx"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause"
-          }
-        }
-      ],
-      "name": "httpx",
-      "purl": "pkg:pypi/httpx@0.27.2",
-      "type": "library",
-      "version": "0.27.2"
-    },
-    {
-      "bom-ref": "idna==3.22",
-      "description": "Internationalized Domain Names in Applications (IDNA)",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Issue tracker",
-          "type": "issue-tracker",
-          "url": "https://github.com/kjd/idna/issues"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Source",
-          "type": "other",
-          "url": "https://github.com/kjd/idna"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://github.com/kjd/idna/blob/master/HISTORY.md"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause"
-          }
-        }
-      ],
-      "name": "idna",
-      "purl": "pkg:pypi/idna@3.22",
-      "type": "library",
-      "version": "3.22"
-    },
-    {
-      "bom-ref": "iniconfig==2.3.1",
-      "description": "brain-dead simple config-ini parsing",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://github.com/pytest-dev/iniconfig"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "name": "iniconfig",
-      "purl": "pkg:pypi/iniconfig@2.3.1",
-      "type": "library",
-      "version": "2.3.1"
-    },
-    {
-      "bom-ref": "packaging==26.4",
-      "description": "Core utilities for Python packages",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://packaging.pypa.io/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Source",
-          "type": "other",
-          "url": "https://github.com/pypa/packaging"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "Apache-2.0 OR BSD-2-Clause"
-        }
-      ],
-      "name": "packaging",
-      "purl": "pkg:pypi/packaging@26.4",
-      "type": "library",
-      "version": "26.4"
-    },
-    {
-      "bom-ref": "pip==25.1.1",
-      "description": "The PyPA recommended tool for installing Python packages.",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://pip.pypa.io"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Source",
-          "type": "other",
-          "url": "https://github.com/pypa/pip"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://pip.pypa.io/en/stable/news/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://pip.pypa.io/"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "name": "pip",
-      "purl": "pkg:pypi/pip@25.1.1",
-      "type": "library",
-      "version": "25.1.1"
-    },
-    {
-      "bom-ref": "pluggy==1.7.0",
-      "description": "plugin and hook calling mechanisms for python",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://pluggy.readthedocs.io/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Issues",
-          "type": "issue-tracker",
-          "url": "https://github.com/pytest-dev/pluggy/issues"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Funding",
-          "type": "other",
-          "url": "https://tidelift.com/subscription/pkg/pypi-pluggy"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://pluggy.readthedocs.io/en/latest/changelog.html"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Repository",
-          "type": "vcs",
-          "url": "https://github.com/pytest-dev/pluggy"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://github.com/pytest-dev/pluggy"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "name": "pluggy",
-      "purl": "pkg:pypi/pluggy@1.7.0",
-      "type": "library",
-      "version": "1.7.0"
-    },
-    {
-      "bom-ref": "pydantic==2.9.2",
-      "description": "Data validation using Python type hints",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://docs.pydantic.dev"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Source",
-          "type": "other",
-          "url": "https://github.com/pydantic/pydantic"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Funding",
-          "type": "other",
-          "url": "https://github.com/sponsors/samuelcolvin"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://docs.pydantic.dev/latest/changelog/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://github.com/pydantic/pydantic"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "name": "pydantic",
-      "purl": "pkg:pypi/pydantic@2.9.2",
-      "type": "library",
-      "version": "2.9.2"
-    },
-    {
-      "bom-ref": "pydantic_core==2.23.4",
-      "description": "Core functionality for Pydantic validation and serialization",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Source",
-          "type": "other",
-          "url": "https://github.com/pydantic/pydantic-core"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Funding",
-          "type": "other",
-          "url": "https://github.com/sponsors/samuelcolvin"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://github.com/pydantic/pydantic-core"
-        },
-        {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
-          "url": "https://github.com/pydantic/pydantic-core"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "name": "pydantic_core",
-      "purl": "pkg:pypi/pydantic-core@2.23.4",
-      "type": "library",
-      "version": "2.23.4"
-    },
-    {
-      "bom-ref": "pytest==8.2.2",
-      "description": "pytest: simple powerful testing with Python",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Tracker",
-          "type": "issue-tracker",
-          "url": "https://github.com/pytest-dev/pytest/issues"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Source",
-          "type": "other",
-          "url": "https://github.com/pytest-dev/pytest"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Twitter",
-          "type": "other",
-          "url": "https://twitter.com/pytestdotorg"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://docs.pytest.org/en/stable/changelog.html"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://docs.pytest.org/en/latest/"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "name": "pytest",
-      "purl": "pkg:pypi/pytest@8.2.2",
-      "type": "library",
-      "version": "8.2.2"
-    },
-    {
-      "bom-ref": "pytest-randomly==3.15.0",
-      "description": "Pytest plugin to randomly order tests and control random.seed.",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Mastodon",
-          "type": "other",
-          "url": "https://fosstodon.org/@adamchainz"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Twitter",
-          "type": "other",
-          "url": "https://twitter.com/adamchainz"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://github.com/pytest-dev/pytest-randomly/blob/main/CHANGELOG.rst"
-        },
-        {
-          "comment": "from packaging metadata: Home-page",
-          "type": "website",
-          "url": "https://github.com/pytest-dev/pytest-randomly"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "name": "pytest-randomly",
-      "purl": "pkg:pypi/pytest-randomly@3.15.0",
-      "type": "library",
-      "version": "3.15.0"
-    },
-    {
-      "bom-ref": "sniffio==1.3.1",
-      "description": "Sniff out which async library your code is running under",
-      "evidence": {
-        "licenses": [
-          {
-            "license": {
-              "id": "MIT"
-            }
-          },
-          {
-            "license": {
-              "name": "License :: OSI Approved :: Apache Software License"
-            }
-          }
-        ]
-      },
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://sniffio.readthedocs.io/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://sniffio.readthedocs.io/en/latest/history.html"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://github.com/python-trio/sniffio"
-        }
-      ],
-      "licenses": [
-        {
-          "expression": "MIT OR Apache-2.0"
-        }
-      ],
-      "name": "sniffio",
-      "purl": "pkg:pypi/sniffio@1.3.1",
-      "type": "library",
-      "version": "1.3.1"
-    },
-    {
-      "bom-ref": "starlette==0.37.2",
-      "description": "The little ASGI library that shines.",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://www.starlette.io/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Source",
-          "type": "other",
-          "url": "https://github.com/encode/starlette"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Funding",
-          "type": "other",
-          "url": "https://github.com/sponsors/encode"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://www.starlette.io/release-notes/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://github.com/encode/starlette"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause"
-          }
-        }
-      ],
-      "name": "starlette",
-      "purl": "pkg:pypi/starlette@0.37.2",
-      "type": "library",
-      "version": "0.37.2"
-    },
-    {
-      "bom-ref": "typing_extensions==4.16.0",
-      "description": "Backported and Experimental Type Hints for Python 3.9+",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Documentation",
-          "type": "documentation",
-          "url": "https://typing-extensions.readthedocs.io/"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Bug Tracker",
-          "type": "issue-tracker",
-          "url": "https://github.com/python/typing_extensions/issues"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Q & A",
-          "type": "other",
-          "url": "https://github.com/python/typing/discussions"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changes",
-          "type": "release-notes",
-          "url": "https://github.com/python/typing_extensions/blob/main/CHANGELOG.md"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Repository",
-          "type": "vcs",
-          "url": "https://github.com/python/typing_extensions"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Home",
-          "type": "website",
-          "url": "https://github.com/python/typing_extensions"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "PSF-2.0"
-          }
-        }
-      ],
-      "name": "typing_extensions",
-      "purl": "pkg:pypi/typing-extensions@4.16.0",
-      "type": "library",
-      "version": "4.16.0"
-    },
-    {
-      "bom-ref": "uvicorn==0.29.0",
-      "description": "The lightning-fast ASGI server.",
-      "externalReferences": [
-        {
-          "comment": "from packaging metadata Project-URL: Source",
-          "type": "other",
-          "url": "https://github.com/encode/uvicorn"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Funding",
-          "type": "other",
-          "url": "https://github.com/sponsors/encode"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Changelog",
-          "type": "release-notes",
-          "url": "https://github.com/encode/uvicorn/blob/master/CHANGELOG.md"
-        },
-        {
-          "comment": "from packaging metadata Project-URL: Homepage",
-          "type": "website",
-          "url": "https://www.uvicorn.org/"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause"
-          }
-        }
-      ],
-      "name": "uvicorn",
-      "properties": [
-        {
-          "name": "cdx:python:package:required-extra",
-          "value": "standard"
-        }
-      ],
-      "purl": "pkg:pypi/uvicorn@0.29.0",
-      "type": "library",
-      "version": "0.29.0"
-    }
-  ],
-  "dependencies": [
-    {
-      "ref": "DevProject_2@DP-544",
-      "dependsOn": [
-        "SQLAlchemy==2.0.59",
-        "SQLAlchemy-Utils==0.41.2",
-        "annotated-types==0.8.0",
-        "anyio==4.16.0",
-        "certifi==2026.11.20",
-        "click==8.5.1",
-        "fastapi==0.115.0",
-        "greenlet==3.5.6",
-        "h11==0.16.0",
-        "httpcore==1.0.9",
-        "httpx==0.27.2",
-        "idna==3.22",
-        "iniconfig==2.3.1",
-        "packaging==26.4",
-        "pip==25.1.1",
-        "pluggy==1.7.0",
-        "pydantic==2.9.2",
-        "pydantic_core==2.23.4",
-        "pytest==8.2.2",
-        "pytest-randomly==3.15.0",
-        "sniffio==1.3.1",
-        "starlette==0.37.2",
-        "typing_extensions==4.16.0",
-        "uvicorn==0.29.0"
-      ]
-    },
-    {
-      "dependsOn": [
-        "SQLAlchemy==2.0.59",
-        "pytest==8.2.2"
-      ],
-      "ref": "SQLAlchemy-Utils==0.41.2"
-    },
-    {
-      "dependsOn": [
-        "greenlet==3.5.6",
-        "typing_extensions==4.16.0"
-      ],
-      "ref": "SQLAlchemy==2.0.59"
-    },
-    {
-      "ref": "annotated-types==0.8.0"
-    },
-    {
-      "dependsOn": [
-        "idna==3.22",
-        "typing_extensions==4.16.0"
-      ],
-      "ref": "anyio==4.16.0"
-    },
-    {
-      "ref": "certifi==2026.11.20"
-    },
-    {
-      "ref": "click==8.5.1"
-    },
-    {
-      "dependsOn": [
-        "httpx==0.27.2",
-        "pydantic==2.9.2",
-        "starlette==0.37.2",
-        "typing_extensions==4.16.0",
-        "uvicorn==0.29.0"
-      ],
-      "ref": "fastapi==0.115.0"
-    },
-    {
-      "ref": "greenlet==3.5.6"
-    },
-    {
-      "ref": "h11==0.16.0"
-    },
-    {
-      "dependsOn": [
-        "anyio==4.16.0",
-        "certifi==2026.11.20",
-        "h11==0.16.0"
-      ],
-      "ref": "httpcore==1.0.9"
-    },
-    {
-      "dependsOn": [
-        "anyio==4.16.0",
-        "certifi==2026.11.20",
-        "click==8.5.1",
-        "httpcore==1.0.9",
-        "idna==3.22",
-        "sniffio==1.3.1"
-      ],
-      "ref": "httpx==0.27.2"
-    },
-    {
-      "dependsOn": [
-        "pytest==8.2.2"
-      ],
-      "ref": "idna==3.22"
-    },
-    {
-      "ref": "iniconfig==2.3.1"
-    },
-    {
-      "ref": "packaging==26.4"
-    },
-    {
-      "ref": "pip==25.1.1"
-    },
-    {
-      "ref": "pluggy==1.7.0"
-    },
-    {
-      "dependsOn": [
-        "annotated-types==0.8.0",
-        "pydantic_core==2.23.4",
-        "typing_extensions==4.16.0"
-      ],
-      "ref": "pydantic==2.9.2"
-    },
-    {
-      "dependsOn": [
-        "typing_extensions==4.16.0"
-      ],
-      "ref": "pydantic_core==2.23.4"
-    },
-    {
-      "dependsOn": [
-        "pytest==8.2.2"
-      ],
-      "ref": "pytest-randomly==3.15.0"
-    },
-    {
-      "dependsOn": [
-        "iniconfig==2.3.1",
-        "packaging==26.4",
-        "pluggy==1.7.0"
-      ],
-      "ref": "pytest==8.2.2"
-    },
-    {
-      "ref": "sniffio==1.3.1"
-    },
-    {
-      "dependsOn": [
-        "anyio==4.16.0",
-        "httpx==0.27.2",
-        "typing_extensions==4.16.0"
-      ],
-      "ref": "starlette==0.37.2"
-    },
-    {
-      "ref": "typing_extensions==4.16.0"
-    },
-    {
-      "dependsOn": [
-        "click==8.5.1",
-        "h11==0.16.0",
-        "typing_extensions==4.16.0"
-      ],
-      "ref": "uvicorn==0.29.0"
-    }
-  ],
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:c32bb51a-4a08-4b60-9191-ead690618023",
+  "version": 1,
   "metadata": {
-    "timestamp": "2026-12-22T01:57:17.694212+00:00",
+    "timestamp": "2026-12-28T07:14:57Z",
     "tools": {
       "components": [
         {
-          "description": "CycloneDX Software Bill of Materials (SBOM) generator for Python projects and environments",
-          "externalReferences": [
-            {
-              "type": "build-system",
-              "url": "https://github.com/CycloneDX/cyclonedx-python/actions"
-            },
-            {
-              "type": "distribution",
-              "url": "https://pypi.org/project/cyclonedx-bom/"
-            },
-            {
-              "type": "documentation",
-              "url": "https://cyclonedx-bom-tool.readthedocs.io/"
-            },
-            {
-              "type": "issue-tracker",
-              "url": "https://github.com/CycloneDX/cyclonedx-python/issues"
-            },
-            {
-              "type": "license",
-              "url": "https://github.com/CycloneDX/cyclonedx-python/blob/main/LICENSE"
-            },
-            {
-              "type": "release-notes",
-              "url": "https://github.com/CycloneDX/cyclonedx-python/blob/main/CHANGELOG.md"
-            },
-            {
-              "type": "vcs",
-              "url": "https://github.com/CycloneDX/cyclonedx-python/"
-            },
-            {
-              "type": "website",
-              "url": "https://github.com/CycloneDX/cyclonedx-python/#readme"
-            }
-          ],
-          "group": "CycloneDX",
-          "licenses": [
-            {
-              "license": {
-                "id": "Apache-2.0"
-              }
-            }
-          ],
-          "name": "cyclonedx-py",
           "type": "application",
-          "version": "9.0.2"
-        },
-        {
-          "description": "Python library for CycloneDX",
-          "externalReferences": [
-            {
-              "type": "build-system",
-              "url": "https://github.com/CycloneDX/cyclonedx-python-lib/actions"
-            },
-            {
-              "type": "distribution",
-              "url": "https://pypi.org/project/cyclonedx-python-lib/"
-            },
-            {
-              "type": "documentation",
-              "url": "https://cyclonedx-python-library.readthedocs.io/"
-            },
-            {
-              "type": "issue-tracker",
-              "url": "https://github.com/CycloneDX/cyclonedx-python-lib/issues"
-            },
-            {
-              "type": "license",
-              "url": "https://github.com/CycloneDX/cyclonedx-python-lib/blob/main/LICENSE"
-            },
-            {
-              "type": "release-notes",
-              "url": "https://github.com/CycloneDX/cyclonedx-python-lib/blob/main/CHANGELOG.md"
-            },
-            {
-              "type": "vcs",
-              "url": "https://github.com/CycloneDX/cyclonedx-python-lib"
-            },
-            {
-              "type": "website",
-              "url": "https://github.com/CycloneDX/cyclonedx-python-lib/#readme"
-            }
-          ],
-          "group": "CycloneDX",
-          "licenses": [
-            {
-              "license": {
-                "id": "Apache-2.0"
-              }
-            }
-          ],
-          "name": "cyclonedx-python-lib",
-          "type": "library",
-          "version": "11.14.0"
+          "author": "anchore",
+          "name": "syft",
+          "version": "1.58.0"
         }
       ]
     },
     "component": {
       "type": "application",
-      "bom-ref": "DevProject_2@DP-544",
-      "name": "DevProject_2",
-      "version": "DP-544"
+      "bom-ref": "DevProject - DP-1385@DP-1391",
+      "name": "DevProject - DP-1385",
+      "version": "DP-1391"
     }
   },
-  "serialNumber": "urn:uuid:1624d147-567a-433b-9793-53fb3260c918",
-  "version": 1,
-  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
-  "bomFormat": "CycloneDX",
-  "specVersion": "1.5"
+  "components": [
+    {
+      "bom-ref": "pkg:pypi/annotated-types@0.6.0?package-id=041909c85c51ea6b",
+      "type": "library",
+      "name": "annotated-types",
+      "version": "0.6.0",
+      "cpe": "cpe:2.3:a:python-annotated-types:python-annotated-types:0.6.0:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/annotated-types@0.6.0",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-annotated-types:python_annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_annotated_types:python-annotated-types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_annotated_types:python_annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-annotated:python-annotated-types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-annotated:python_annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_annotated:python-annotated-types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_annotated:python_annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:annotated-types:python-annotated-types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:annotated-types:python_annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:annotated_types:python-annotated-types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:annotated_types:python_annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-annotated-types:annotated-types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-annotated-types:annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_annotated_types:annotated-types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_annotated_types:annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:annotated:python-annotated-types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:annotated:python_annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-annotated:annotated-types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-annotated:annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_annotated:annotated-types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_annotated:annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:annotated-types:annotated-types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:annotated-types:annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:annotated_types:annotated-types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:annotated_types:annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-annotated-types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:annotated:annotated-types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:annotated:annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:annotated-types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:annotated_types:0.6.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/anyio@4.3.0?package-id=a63819134be4d6cd",
+      "type": "library",
+      "name": "anyio",
+      "version": "4.3.0",
+      "cpe": "cpe:2.3:a:python-anyio:python-anyio:4.3.0:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/anyio@4.3.0",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-anyio:python_anyio:4.3.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_anyio:python-anyio:4.3.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_anyio:python_anyio:4.3.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-anyio:4.3.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_anyio:4.3.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:anyio:python-anyio:4.3.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:anyio:python_anyio:4.3.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-anyio:anyio:4.3.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_anyio:anyio:4.3.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:anyio:4.3.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:anyio:anyio:4.3.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/certifi@2024.2.2?package-id=76279d50276becfd",
+      "type": "library",
+      "name": "certifi",
+      "version": "2024.2.2",
+      "cpe": "cpe:2.3:a:certifi:certifi:2024.2.2:*:*:*:*:python:*:*",
+      "purl": "pkg:pypi/certifi@2024.2.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/click@8.1.7?package-id=6475ecbd297fef05",
+      "type": "library",
+      "name": "click",
+      "version": "8.1.7",
+      "cpe": "cpe:2.3:a:python-click:python-click:8.1.7:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/click@8.1.7",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-click:python_click:8.1.7:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_click:python-click:8.1.7:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_click:python_click:8.1.7:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-click:8.1.7:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_click:8.1.7:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:click:python-click:8.1.7:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:click:python_click:8.1.7:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-click:click:8.1.7:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_click:click:8.1.7:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:click:8.1.7:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:click:click:8.1.7:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/colorama@0.4.6?package-id=754ada8d4566a598",
+      "type": "library",
+      "name": "colorama",
+      "version": "0.4.6",
+      "cpe": "cpe:2.3:a:python-colorama:python-colorama:0.4.6:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-colorama:python_colorama:0.4.6:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_colorama:python-colorama:0.4.6:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_colorama:python_colorama:0.4.6:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:colorama:python-colorama:0.4.6:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:colorama:python_colorama:0.4.6:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-colorama:colorama:0.4.6:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_colorama:colorama:0.4.6:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-colorama:0.4.6:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_colorama:0.4.6:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:colorama:colorama:0.4.6:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:colorama:0.4.6:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/fastapi@0.110.3?package-id=8dff8dec178edf35",
+      "type": "library",
+      "name": "fastapi",
+      "version": "0.110.3",
+      "cpe": "cpe:2.3:a:python-fastapi:python-fastapi:0.110.3:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/fastapi@0.110.3",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-fastapi:python_fastapi:0.110.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_fastapi:python-fastapi:0.110.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_fastapi:python_fastapi:0.110.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:fastapi:python-fastapi:0.110.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:fastapi:python_fastapi:0.110.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-fastapi:fastapi:0.110.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_fastapi:fastapi:0.110.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-fastapi:0.110.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_fastapi:0.110.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:fastapi:fastapi:0.110.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:fastapi:0.110.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/fastapi@0.115.0?package-id=99817abab03f09b5",
+      "type": "library",
+      "name": "fastapi",
+      "version": "0.115.0",
+      "cpe": "cpe:2.3:a:python-fastapi:python-fastapi:0.115.0:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/fastapi@0.115.0",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-pip-requirements-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-fastapi:python_fastapi:0.115.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_fastapi:python-fastapi:0.115.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_fastapi:python_fastapi:0.115.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:fastapi:python-fastapi:0.115.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:fastapi:python_fastapi:0.115.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-fastapi:fastapi:0.115.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_fastapi:fastapi:0.115.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-fastapi:0.115.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_fastapi:0.115.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:fastapi:fastapi:0.115.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:fastapi:0.115.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/requirements.txt"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/greenlet@3.0.3?package-id=34c11ba596798a12",
+      "type": "library",
+      "name": "greenlet",
+      "version": "3.0.3",
+      "cpe": "cpe:2.3:a:python-greenlet:python-greenlet:3.0.3:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/greenlet@3.0.3",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-greenlet:python_greenlet:3.0.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_greenlet:python-greenlet:3.0.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_greenlet:python_greenlet:3.0.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:greenlet:python-greenlet:3.0.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:greenlet:python_greenlet:3.0.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-greenlet:greenlet:3.0.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_greenlet:greenlet:3.0.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-greenlet:3.0.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_greenlet:3.0.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:greenlet:greenlet:3.0.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:greenlet:3.0.3:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/h11@0.14.0?package-id=dc78944bce067d9a",
+      "type": "library",
+      "name": "h11",
+      "version": "0.14.0",
+      "cpe": "cpe:2.3:a:python-h11:python-h11:0.14.0:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/h11@0.14.0",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-h11:python_h11:0.14.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_h11:python-h11:0.14.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_h11:python_h11:0.14.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-h11:0.14.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_h11:0.14.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:h11:python-h11:0.14.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:h11:python_h11:0.14.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-h11:h11:0.14.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_h11:h11:0.14.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:h11:0.14.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:h11:h11:0.14.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/httpcore@1.0.5?package-id=bc1e8a9f20be5cc6",
+      "type": "library",
+      "name": "httpcore",
+      "version": "1.0.5",
+      "cpe": "cpe:2.3:a:python-httpcore:python-httpcore:1.0.5:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/httpcore@1.0.5",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-httpcore:python_httpcore:1.0.5:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_httpcore:python-httpcore:1.0.5:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_httpcore:python_httpcore:1.0.5:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:httpcore:python-httpcore:1.0.5:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:httpcore:python_httpcore:1.0.5:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-httpcore:httpcore:1.0.5:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_httpcore:httpcore:1.0.5:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-httpcore:1.0.5:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_httpcore:1.0.5:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:httpcore:httpcore:1.0.5:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:httpcore:1.0.5:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/httpx@0.27.0?package-id=62f0ecd2108aac7a",
+      "type": "library",
+      "name": "httpx",
+      "version": "0.27.0",
+      "cpe": "cpe:2.3:a:encode:httpx:0.27.0:*:*:*:*:python:*:*",
+      "purl": "pkg:pypi/httpx@0.27.0",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/idna@3.7?package-id=ffe8cf1585aac85a",
+      "type": "library",
+      "name": "idna",
+      "version": "3.7",
+      "cpe": "cpe:2.3:a:kjd:internationalized_domain_names_in_applications:3.7:*:*:*:*:python:*:*",
+      "purl": "pkg:pypi/idna@3.7",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/iniconfig@2.0.0?package-id=5809608325b83267",
+      "type": "library",
+      "name": "iniconfig",
+      "version": "2.0.0",
+      "cpe": "cpe:2.3:a:python-iniconfig:python-iniconfig:2.0.0:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/iniconfig@2.0.0",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-iniconfig:python_iniconfig:2.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_iniconfig:python-iniconfig:2.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_iniconfig:python_iniconfig:2.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:iniconfig:python-iniconfig:2.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:iniconfig:python_iniconfig:2.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-iniconfig:iniconfig:2.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_iniconfig:iniconfig:2.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-iniconfig:2.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_iniconfig:2.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:iniconfig:iniconfig:2.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:iniconfig:2.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/packaging@24.0?package-id=e59af3da624e7d63",
+      "type": "library",
+      "name": "packaging",
+      "version": "24.0",
+      "cpe": "cpe:2.3:a:python-packaging:python-packaging:24.0:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/packaging@24.0",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-packaging:python_packaging:24.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_packaging:python-packaging:24.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_packaging:python_packaging:24.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:packaging:python-packaging:24.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:packaging:python_packaging:24.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-packaging:packaging:24.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_packaging:packaging:24.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-packaging:24.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_packaging:24.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:packaging:packaging:24.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:packaging:24.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pluggy@1.5.0?package-id=48e76c24cb814e6e",
+      "type": "library",
+      "name": "pluggy",
+      "version": "1.5.0",
+      "cpe": "cpe:2.3:a:python-pluggy:python-pluggy:1.5.0:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/pluggy@1.5.0",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pluggy:python_pluggy:1.5.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pluggy:python-pluggy:1.5.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pluggy:python_pluggy:1.5.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pluggy:python-pluggy:1.5.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pluggy:python_pluggy:1.5.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pluggy:pluggy:1.5.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-pluggy:1.5.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_pluggy:1.5.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pluggy:pluggy:1.5.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pluggy:pluggy:1.5.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:pluggy:1.5.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pydantic@2.7.1?package-id=1df5b33bd525f879",
+      "type": "library",
+      "name": "pydantic",
+      "version": "2.7.1",
+      "cpe": "cpe:2.3:a:python-pydantic:python-pydantic:2.7.1:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/pydantic@2.7.1",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:python_pydantic:2.7.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:python-pydantic:2.7.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:python_pydantic:2.7.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:python-pydantic:2.7.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:python_pydantic:2.7.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:pydantic:2.7.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:pydantic:2.7.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-pydantic:2.7.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_pydantic:2.7.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:pydantic:2.7.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:pydantic:2.7.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pydantic@2.9.2?package-id=8163e586c6aeb514",
+      "type": "library",
+      "name": "pydantic",
+      "version": "2.9.2",
+      "cpe": "cpe:2.3:a:python-pydantic:python-pydantic:2.9.2:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/pydantic@2.9.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-pip-requirements-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:python_pydantic:2.9.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:python-pydantic:2.9.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:python_pydantic:2.9.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:python-pydantic:2.9.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:python_pydantic:2.9.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:pydantic:2.9.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:pydantic:2.9.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-pydantic:2.9.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_pydantic:2.9.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:pydantic:2.9.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:pydantic:2.9.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/requirements.txt"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pydantic-core@2.18.2?package-id=e742ab49cb818dfa",
+      "type": "library",
+      "name": "pydantic-core",
+      "version": "2.18.2",
+      "cpe": "cpe:2.3:a:python-pydantic-core:python-pydantic-core:2.18.2:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/pydantic-core@2.18.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic-core:python_pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic_core:python-pydantic-core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic_core:python_pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:python-pydantic-core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:python_pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:python-pydantic-core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:python_pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic-core:python-pydantic-core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic-core:python_pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic_core:python-pydantic-core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic_core:python_pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic-core:pydantic-core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic-core:pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic_core:pydantic-core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic_core:pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:python-pydantic-core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:python_pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:pydantic-core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pydantic:pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:pydantic-core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pydantic:pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic-core:pydantic-core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic-core:pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic_core:pydantic-core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic_core:pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-pydantic-core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:pydantic-core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pydantic:pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:pydantic-core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:pydantic_core:2.18.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pytest@8.2.0?package-id=e915e2f7f687aa1e",
+      "type": "library",
+      "name": "pytest",
+      "version": "8.2.0",
+      "cpe": "cpe:2.3:a:python-pytest:python-pytest:8.2.0:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/pytest@8.2.0",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pytest:python_pytest:8.2.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pytest:python-pytest:8.2.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pytest:python_pytest:8.2.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pytest:python-pytest:8.2.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pytest:python_pytest:8.2.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pytest:pytest:8.2.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-pytest:8.2.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_pytest:8.2.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pytest:pytest:8.2.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pytest:pytest:8.2.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:pytest:8.2.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pytest-randomly@3.15.0?package-id=5a028fed1ebedf53",
+      "type": "library",
+      "name": "pytest-randomly",
+      "version": "3.15.0",
+      "cpe": "cpe:2.3:a:python-pytest-randomly:python-pytest-randomly:3.15.0:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/pytest-randomly@3.15.0",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pytest-randomly:python_pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pytest_randomly:python-pytest-randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pytest_randomly:python_pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pytest-randomly:python-pytest-randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pytest-randomly:python_pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pytest_randomly:python-pytest-randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pytest_randomly:python_pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pytest-randomly:pytest-randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pytest-randomly:pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pytest_randomly:pytest-randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pytest_randomly:pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pytest:python-pytest-randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pytest:python_pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pytest:python-pytest-randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pytest:python_pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pytest-randomly:pytest-randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pytest-randomly:pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pytest_randomly:pytest-randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pytest_randomly:pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pytest:python-pytest-randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pytest:python_pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pytest:pytest-randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-pytest:pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-pytest-randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pytest:pytest-randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_pytest:pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pytest:pytest-randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:pytest:pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:pytest-randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:pytest_randomly:3.15.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/sniffio@1.3.1?package-id=cccc3177ef1d0e78",
+      "type": "library",
+      "name": "sniffio",
+      "version": "1.3.1",
+      "cpe": "cpe:2.3:a:python-sniffio:python-sniffio:1.3.1:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/sniffio@1.3.1",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-sniffio:python_sniffio:1.3.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_sniffio:python-sniffio:1.3.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_sniffio:python_sniffio:1.3.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-sniffio:sniffio:1.3.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_sniffio:sniffio:1.3.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sniffio:python-sniffio:1.3.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sniffio:python_sniffio:1.3.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-sniffio:1.3.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_sniffio:1.3.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sniffio:sniffio:1.3.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:sniffio:1.3.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/sqlalchemy@2.0.29?package-id=8445feea627ef8d7",
+      "type": "library",
+      "name": "sqlalchemy",
+      "version": "2.0.29",
+      "cpe": "cpe:2.3:a:python-sqlalchemy:python-sqlalchemy:2.0.29:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/sqlalchemy@2.0.29",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-sqlalchemy:python_sqlalchemy:2.0.29:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_sqlalchemy:python-sqlalchemy:2.0.29:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_sqlalchemy:python_sqlalchemy:2.0.29:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-sqlalchemy:sqlalchemy:2.0.29:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_sqlalchemy:sqlalchemy:2.0.29:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sqlalchemy:python-sqlalchemy:2.0.29:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sqlalchemy:python_sqlalchemy:2.0.29:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-sqlalchemy:2.0.29:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_sqlalchemy:2.0.29:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sqlalchemy:sqlalchemy:2.0.29:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:sqlalchemy:2.0.29:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/sqlalchemy-utils@0.41.2?package-id=c5a685f0ecc9f4b9",
+      "type": "library",
+      "name": "sqlalchemy-utils",
+      "version": "0.41.2",
+      "cpe": "cpe:2.3:a:python-sqlalchemy-utils:python-sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/sqlalchemy-utils@0.41.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-sqlalchemy-utils:python_sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_sqlalchemy_utils:python-sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_sqlalchemy_utils:python_sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-sqlalchemy:python-sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-sqlalchemy:python_sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_sqlalchemy:python-sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_sqlalchemy:python_sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-sqlalchemy-utils:sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-sqlalchemy-utils:sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_sqlalchemy_utils:sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_sqlalchemy_utils:sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sqlalchemy-utils:python-sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sqlalchemy-utils:python_sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sqlalchemy_utils:python-sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sqlalchemy_utils:python_sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-sqlalchemy:sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-sqlalchemy:sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_sqlalchemy:sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_sqlalchemy:sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sqlalchemy:python-sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sqlalchemy:python_sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sqlalchemy-utils:sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sqlalchemy-utils:sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sqlalchemy_utils:sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sqlalchemy_utils:sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sqlalchemy:sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:sqlalchemy:sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:sqlalchemy-utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:sqlalchemy_utils:0.41.2:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/starlette@0.37.2?package-id=8a5dbb9d4a76a76f",
+      "type": "library",
+      "name": "starlette",
+      "version": "0.37.2",
+      "cpe": "cpe:2.3:a:encode:starlette:0.37.2:*:*:*:*:python:*:*",
+      "purl": "pkg:pypi/starlette@0.37.2",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/typing-extensions@4.11.0?package-id=a6084470637e334f",
+      "type": "library",
+      "name": "typing-extensions",
+      "version": "4.11.0",
+      "cpe": "cpe:2.3:a:python-typing-extensions:python-typing-extensions:4.11.0:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/typing-extensions@4.11.0",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-typing-extensions:python_typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_typing_extensions:python-typing-extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_typing_extensions:python_typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-typing-extensions:typing-extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-typing-extensions:typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_typing_extensions:typing-extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_typing_extensions:typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:typing-extensions:python-typing-extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:typing-extensions:python_typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:typing_extensions:python-typing-extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:typing_extensions:python_typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-typing:python-typing-extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-typing:python_typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_typing:python-typing-extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_typing:python_typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:typing-extensions:typing-extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:typing-extensions:typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:typing_extensions:typing-extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:typing_extensions:typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-typing:typing-extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-typing:typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-typing-extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_typing:typing-extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_typing:typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:typing:python-typing-extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:typing:python_typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:typing-extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:typing:typing-extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:typing:typing_extensions:4.11.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/uvicorn@0.29.0?package-id=7cd690ee6f4f1846",
+      "type": "library",
+      "name": "uvicorn",
+      "version": "0.29.0",
+      "cpe": "cpe:2.3:a:python-uvicorn:python-uvicorn:0.29.0:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/uvicorn@0.29.0",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-poetry-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-uvicorn:python_uvicorn:0.29.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_uvicorn:python-uvicorn:0.29.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_uvicorn:python_uvicorn:0.29.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-uvicorn:uvicorn:0.29.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_uvicorn:uvicorn:0.29.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:uvicorn:python-uvicorn:0.29.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:uvicorn:python_uvicorn:0.29.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-uvicorn:0.29.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_uvicorn:0.29.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:uvicorn:uvicorn:0.29.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:uvicorn:0.29.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/poetry.lock"
+        }
+      ]
+    },
+    {
+      "bom-ref": "4490038dd0eaaf1f",
+      "type": "file",
+      "name": "/poetry.lock",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "db7a82f1dc3452b8dedeef8616ff9dadfccf28d6"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5e9add8d6368ce811671be0bddfb63de439061c3811d91665b4dc9e049ad2aa4"
+        }
+      ]
+    },
+    {
+      "bom-ref": "26ca2b7dc025d550",
+      "type": "file",
+      "name": "/requirements.txt",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "78967bb38958a2f94a4ae8bc900c57ce3faa18a9"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "da533bae666c00efb0192395d2002c6af9e942469e766f1551122f9d46ee8e4d"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "DevProject - DP-1385@DP-1391",
+      "dependsOn": [
+        "pkg:pypi/annotated-types@0.6.0?package-id=041909c85c51ea6b",
+        "pkg:pypi/anyio@4.3.0?package-id=a63819134be4d6cd",
+        "pkg:pypi/certifi@2024.2.2?package-id=76279d50276becfd",
+        "pkg:pypi/click@8.1.7?package-id=6475ecbd297fef05",
+        "pkg:pypi/colorama@0.4.6?package-id=754ada8d4566a598",
+        "pkg:pypi/fastapi@0.110.3?package-id=8dff8dec178edf35",
+        "pkg:pypi/fastapi@0.115.0?package-id=99817abab03f09b5",
+        "pkg:pypi/greenlet@3.0.3?package-id=34c11ba596798a12",
+        "pkg:pypi/h11@0.14.0?package-id=dc78944bce067d9a",
+        "pkg:pypi/httpcore@1.0.5?package-id=bc1e8a9f20be5cc6",
+        "pkg:pypi/httpx@0.27.0?package-id=62f0ecd2108aac7a",
+        "pkg:pypi/idna@3.7?package-id=ffe8cf1585aac85a",
+        "pkg:pypi/iniconfig@2.0.0?package-id=5809608325b83267",
+        "pkg:pypi/packaging@24.0?package-id=e59af3da624e7d63",
+        "pkg:pypi/pluggy@1.5.0?package-id=48e76c24cb814e6e",
+        "pkg:pypi/pydantic@2.7.1?package-id=1df5b33bd525f879",
+        "pkg:pypi/pydantic@2.9.2?package-id=8163e586c6aeb514",
+        "pkg:pypi/pydantic-core@2.18.2?package-id=e742ab49cb818dfa",
+        "pkg:pypi/pytest@8.2.0?package-id=e915e2f7f687aa1e",
+        "pkg:pypi/pytest-randomly@3.15.0?package-id=5a028fed1ebedf53",
+        "pkg:pypi/sniffio@1.3.1?package-id=cccc3177ef1d0e78",
+        "pkg:pypi/sqlalchemy@2.0.29?package-id=8445feea627ef8d7",
+        "pkg:pypi/sqlalchemy-utils@0.41.2?package-id=c5a685f0ecc9f4b9",
+        "pkg:pypi/starlette@0.37.2?package-id=8a5dbb9d4a76a76f",
+        "pkg:pypi/typing-extensions@4.11.0?package-id=a6084470637e334f",
+        "pkg:pypi/uvicorn@0.29.0?package-id=7cd690ee6f4f1846",
+        "4490038dd0eaaf1f",
+        "26ca2b7dc025d550"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/anyio@4.3.0?package-id=a63819134be4d6cd",
+      "dependsOn": [
+        "pkg:pypi/anyio@4.3.0?package-id=a63819134be4d6cd",
+        "pkg:pypi/idna@3.7?package-id=ffe8cf1585aac85a",
+        "pkg:pypi/packaging@24.0?package-id=e59af3da624e7d63",
+        "pkg:pypi/pytest@8.2.0?package-id=e915e2f7f687aa1e",
+        "pkg:pypi/sniffio@1.3.1?package-id=cccc3177ef1d0e78"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/click@8.1.7?package-id=6475ecbd297fef05",
+      "dependsOn": [
+        "pkg:pypi/colorama@0.4.6?package-id=754ada8d4566a598"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/fastapi@0.110.3?package-id=8dff8dec178edf35",
+      "dependsOn": [
+        "pkg:pypi/httpx@0.27.0?package-id=62f0ecd2108aac7a",
+        "pkg:pypi/pydantic@2.7.1?package-id=1df5b33bd525f879",
+        "pkg:pypi/starlette@0.37.2?package-id=8a5dbb9d4a76a76f",
+        "pkg:pypi/typing-extensions@4.11.0?package-id=a6084470637e334f",
+        "pkg:pypi/uvicorn@0.29.0?package-id=7cd690ee6f4f1846"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/httpcore@1.0.5?package-id=bc1e8a9f20be5cc6",
+      "dependsOn": [
+        "pkg:pypi/anyio@4.3.0?package-id=a63819134be4d6cd",
+        "pkg:pypi/certifi@2024.2.2?package-id=76279d50276becfd",
+        "pkg:pypi/h11@0.14.0?package-id=dc78944bce067d9a"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/httpx@0.27.0?package-id=62f0ecd2108aac7a",
+      "dependsOn": [
+        "pkg:pypi/anyio@4.3.0?package-id=a63819134be4d6cd",
+        "pkg:pypi/certifi@2024.2.2?package-id=76279d50276becfd",
+        "pkg:pypi/click@8.1.7?package-id=6475ecbd297fef05",
+        "pkg:pypi/httpcore@1.0.5?package-id=bc1e8a9f20be5cc6",
+        "pkg:pypi/idna@3.7?package-id=ffe8cf1585aac85a",
+        "pkg:pypi/sniffio@1.3.1?package-id=cccc3177ef1d0e78"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pluggy@1.5.0?package-id=48e76c24cb814e6e",
+      "dependsOn": [
+        "pkg:pypi/pytest@8.2.0?package-id=e915e2f7f687aa1e"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pydantic-core@2.18.2?package-id=e742ab49cb818dfa",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.11.0?package-id=a6084470637e334f"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pydantic@2.7.1?package-id=1df5b33bd525f879",
+      "dependsOn": [
+        "pkg:pypi/annotated-types@0.6.0?package-id=041909c85c51ea6b",
+        "pkg:pypi/pydantic-core@2.18.2?package-id=e742ab49cb818dfa",
+        "pkg:pypi/typing-extensions@4.11.0?package-id=a6084470637e334f"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pytest-randomly@3.15.0?package-id=5a028fed1ebedf53",
+      "dependsOn": [
+        "pkg:pypi/pytest@8.2.0?package-id=e915e2f7f687aa1e"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/pytest@8.2.0?package-id=e915e2f7f687aa1e",
+      "dependsOn": [
+        "pkg:pypi/colorama@0.4.6?package-id=754ada8d4566a598",
+        "pkg:pypi/iniconfig@2.0.0?package-id=5809608325b83267",
+        "pkg:pypi/packaging@24.0?package-id=e59af3da624e7d63",
+        "pkg:pypi/pluggy@1.5.0?package-id=48e76c24cb814e6e"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/sqlalchemy-utils@0.41.2?package-id=c5a685f0ecc9f4b9",
+      "dependsOn": [
+        "pkg:pypi/pytest@8.2.0?package-id=e915e2f7f687aa1e",
+        "pkg:pypi/sqlalchemy@2.0.29?package-id=8445feea627ef8d7"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/sqlalchemy@2.0.29?package-id=8445feea627ef8d7",
+      "dependsOn": [
+        "pkg:pypi/greenlet@3.0.3?package-id=34c11ba596798a12",
+        "pkg:pypi/typing-extensions@4.11.0?package-id=a6084470637e334f"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/starlette@0.37.2?package-id=8a5dbb9d4a76a76f",
+      "dependsOn": [
+        "pkg:pypi/anyio@4.3.0?package-id=a63819134be4d6cd",
+        "pkg:pypi/httpx@0.27.0?package-id=62f0ecd2108aac7a"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/uvicorn@0.29.0?package-id=7cd690ee6f4f1846",
+      "dependsOn": [
+        "pkg:pypi/click@8.1.7?package-id=6475ecbd297fef05",
+        "pkg:pypi/colorama@0.4.6?package-id=754ada8d4566a598",
+        "pkg:pypi/h11@0.14.0?package-id=dc78944bce067d9a"
+      ]
+    }
+  ]
 }
