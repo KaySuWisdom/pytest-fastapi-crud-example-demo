@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:cb4fdae7-e5de-40bd-a658-627ecb577622",
+  "serialNumber": "urn:uuid:53e52479-383e-4624-af51-5ffe5ffbf210",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-28T09:58:19Z",
+    "timestamp": "2026-12-29T08:37:29Z",
     "tools": {
       "components": [
         {
@@ -18,9 +18,9 @@
     },
     "component": {
       "type": "application",
-      "bom-ref": "DevProject - DP-1385@DP-1393",
+      "bom-ref": "DevProject - DP-1385@DP-1396",
       "name": "DevProject - DP-1385",
-      "version": "DP-1393"
+      "version": "DP-1396"
     }
   },
   "components": [
@@ -2205,7 +2205,7 @@
   ],
   "dependencies": [
     {
-      "ref": "DevProject - DP-1385@DP-1393",
+      "ref": "DevProject - DP-1385@DP-1396",
       "dependsOn": [
         "pkg:pypi/annotated-types@0.6.0?package-id=041909c85c51ea6b",
         "pkg:pypi/anyio@4.3.0?package-id=a63819134be4d6cd",
